@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Google Workspace",
+    "description": "Reads Gmail, Google Sheets, Calendar and Drive through the user's own Google account. Call google_status to see whether an account is connected, then google_connect for a consent link; the refresh token is kept in the Harness credential store. Read tools: gmail_search, gmail_read, sheets_info, sheets_read, calendar_list, drive_search, drive_read. Write tools — gmail_send, sheets_append, calendar_create — are registered only when allowWrite is set in the plugin config, and they act immediately because this profile runs with approvals disabled. Connecting needs an OAuth client from the user's own Google Cloud project; the Google APIs must be enabled there and the consent screen published, because an app left in Testing mode expires refresh tokens after seven days."
+  }
+}

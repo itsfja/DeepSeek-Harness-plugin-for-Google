@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Google Workspace",
+    "description": "通过用户本人的 Google 账号读写 Gmail、Google 表格、日历和云端硬盘。先调用 google_status 查看是否已连接，再用 google_connect 获取授权链接；刷新令牌保存在 Harness 凭据存储中。读取类工具：gmail_search、gmail_read、sheets_info、sheets_read、calendar_list、drive_search、drive_read。写入类工具 gmail_send、sheets_append、calendar_create 仅在插件配置开启 allowWrite 时注册，且由于本配置关闭了审批，它们会立即执行。连接需要用户自己 Google Cloud 项目中的 OAuth 客户端；须在其中启用相应 Google API 并将同意屏幕发布为正式版，因为停留在测试模式的应用其刷新令牌七天后失效。"
+  }
+}

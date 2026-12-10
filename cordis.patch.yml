@@ -1,0 +1,13 @@
+# Inserts the Google Workspace tool plugin. `config` here is the row's complete
+# configuration: change these values to turn tool groups on or off, or to allow
+# write tools. The OAuth client id and secret are NOT stored here; they live in
+# the Harness credential store (see README).
+- insert:
+    - id: google-workspace
+      name: '@local/dsh-plugin-google-workspace'
+      config:
+        gmail: true
+        sheets: true
+        calendar: true
+        drive: true
+        allowWrite: false
