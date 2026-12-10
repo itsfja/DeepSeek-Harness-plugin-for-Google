@@ -17,7 +17,7 @@
  * Every tool returns one bounded text block; structured per-API payloads stay in
  * the Host instead of being re-sent to the model on every turn.
  *
- * @module @local/dsh-plugin-google-workspace
+ * @module dsh-plugin-google-workspace
  */
 
 import { createHash, randomBytes } from 'node:crypto'

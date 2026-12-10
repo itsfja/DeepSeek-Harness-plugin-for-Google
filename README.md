@@ -55,7 +55,7 @@ layer, and a targeted override replaces that row's whole config:
 
 ```yaml
 - id: google-workspace
-  name: '@local/dsh-plugin-google-workspace'
+  name: 'dsh-plugin-google-workspace'
   config:
     gmail: true
     sheets: true

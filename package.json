@@ -1,5 +1,5 @@
 {
-  "name": "@local/dsh-plugin-google-workspace",
+  "name": "dsh-plugin-google-workspace",
   "version": "0.1.0",
   "private": true,
   "license": "MIT",

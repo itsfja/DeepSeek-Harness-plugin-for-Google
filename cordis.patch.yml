@@ -4,7 +4,7 @@
 # the Harness credential store (see README).
 - insert:
     - id: google-workspace
-      name: '@local/dsh-plugin-google-workspace'
+      name: 'dsh-plugin-google-workspace'
       config:
         gmail: true
         sheets: true
